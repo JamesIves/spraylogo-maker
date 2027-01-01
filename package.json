@@ -24,7 +24,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "gifuct-js": "2.1.2"
   },
   "devDependencies": {
